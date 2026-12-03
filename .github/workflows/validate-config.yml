@@ -37,3 +37,8 @@ jobs:
         run: |
           mkdir tmp/
           python tools/convert.py -a -d tmp/ ispdb/*
+          test -f tmp/generated_files.json
+
+      - name: Run convert.py without an output directory
+        run: |
+          python tools/convert.py ispdb/aol.com.xml > /dev/null
