@@ -134,6 +134,11 @@ def main():
 
         sys.exit(1)
 
+    # Without an output directory the configs were only printed, so there is
+    # no list of written files to record.
+    if not args.d:
+        return
+
     # Sort the list for idempotency.
     out_file_names.sort()
 
