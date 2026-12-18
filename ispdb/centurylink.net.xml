@@ -3,6 +3,7 @@
   <emailProvider id="centurylink.net">
     <domain>centurylink.net</domain>
     <domain>embarqmail.com</domain>
+    <domain>myctl.net</domain>
     <displayName>CenturyLink.net</displayName>
     <displayShortName>CenturyLink</displayShortName>
     <incomingServer type="pop3">
