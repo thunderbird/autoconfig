@@ -5,6 +5,13 @@
     <domain>biglobe.ne.jp</domain>
     <displayName>Biglobe</displayName>
     <displayShortName>Biglobe</displayShortName>
+    <incomingServer type="imap">
+      <hostname>mail.biglobe.ne.jp</hostname>
+      <port>993</port>
+      <socketType>SSL</socketType>
+      <username>%EMAILADDRESS%</username>
+      <authentication>password-cleartext</authentication>
+    </incomingServer>
     <incomingServer type="pop3">
       <hostname>mail.biglobe.ne.jp</hostname>
       <port>995</port>
@@ -19,5 +26,6 @@
       <username>%EMAILADDRESS%</username>
       <authentication>password-cleartext</authentication>
     </outgoingServer>
+    <documentation url="https://faq.support.biglobe.ne.jp/faq_detail.html?faq_id=20845" />
   </emailProvider>
 </clientConfig>
