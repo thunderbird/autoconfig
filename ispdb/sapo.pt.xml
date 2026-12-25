@@ -30,6 +30,13 @@
          <authentication>password-cleartext</authentication>
          <username>%EMAILADDRESS%</username>
       </outgoingServer>  
+      <outgoingServer type="smtp">
+         <hostname>smtp.sapo.pt</hostname>
+         <port>587</port>
+         <socketType>STARTTLS</socketType>
+         <authentication>password-cleartext</authentication>
+         <username>%EMAILADDRESS%</username>
+      </outgoingServer>
       <documentation url="https://ajuda.sapo.pt/configurar-programa-de-email-70015">
          <descr lang="en">E-mail settings for addresses ending in @sapo.pt</descr>
       </documentation>
